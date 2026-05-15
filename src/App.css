@@ -1,0 +1,43 @@
+#galaxy-watch8-viewer {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Premium ambient glow orbs */
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 500px 350px at 15% 85%, rgba(0, 195, 255, 0.025), transparent),
+    radial-gradient(ellipse 400px 400px at 85% 15%, rgba(65, 105, 225, 0.025), transparent),
+    radial-gradient(ellipse 700px 500px at 50% 50%, rgba(20, 40, 160, 0.015), transparent);
+}
+
+canvas { outline: none; }
+
+/* Scrollbar for info panel */
+.info-panel { scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.06) transparent; }
+
+/* Exploded sidebar mobile */
+@media (max-width: 768px) {
+  .exploded-sidebar {
+    left: 8px !important;
+    top: auto !important;
+    bottom: 70px !important;
+    transform: none !important;
+    flex-direction: row !important;
+    overflow-x: auto;
+    max-width: calc(100vw - 16px);
+    gap: 3px !important;
+  }
+  .exploded-sidebar button {
+    min-width: auto !important;
+    font-size: 0.65rem !important;
+    padding: 5px 8px !important;
+    white-space: nowrap;
+  }
+}
